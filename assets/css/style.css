@@ -357,10 +357,14 @@ main {
   border-radius: 8px;
 }
 
+/*
+   show contacts info 
+*/
+
 .info_more-btn {
   position: absolute;
-  top: -15px;
-  right: -15px;
+  top: 10px;
+  right: 10px;
   border-radius: 0 15px;
   font-size: 13px;
   color: var(--orange-yellow-crayola);
@@ -1352,8 +1356,8 @@ textarea.form-input::-webkit-resizer { display: none; }
   .info-content .title { padding: 5px 18px; }
 
   .info_more-btn {
-    top: -30px;
-    right: -30px;
+    top: 10px;
+    right: 10px;
     padding: 10px 15px;
   }
 
@@ -1395,8 +1399,8 @@ textarea.form-input::-webkit-resizer { display: none; }
   .info-content .title { padding: 5px 18px; }
 
   .info_more-btn {
-    top: -30px;
-    right: -30px;
+    top: 10px;
+    right: 10px;
     padding: 10px 15px;
   }
 
@@ -1520,8 +1524,8 @@ textarea.form-input::-webkit-resizer { display: none; }
   .info-content .title { padding: 5px 18px; }
 
   .info_more-btn {
-    top: -30px;
-    right: -30px;
+    top: 10px;
+    right: 10px;
     padding: 10px 15px;
   }
 
