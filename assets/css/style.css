@@ -848,6 +848,50 @@ main {
 
 .skills-list { padding: 20px; }
 
+.language-animation {
+  position: relative;
+  width: min(100%, 480px);
+  height: 250px;
+  margin: 10px auto 0;
+}
+
+.language-badge {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 72px;
+  height: 64px;
+  animation: language-float 4s ease-in-out infinite;
+}
+
+.language-badge img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.language-badge-html { top: 4px; left: 2%; }
+.language-badge-css { top: 4px; left: 26%; animation-delay: -1s; }
+.language-badge-js { top: 4px; left: 50%; animation-delay: -2s; }
+.language-badge-python { top: 4px; left: 74%; animation-delay: -2.5s; }
+.language-badge-react { top: 88px; left: 14%; animation-delay: -0.5s; }
+.language-badge-c { top: 88px; left: 44%; animation-delay: -1.5s; }
+.language-badge-java { top: 88px; left: 74%; animation-delay: -3s; }
+.language-badge-sql { top: 172px; left: 2%; animation-delay: -1.25s; }
+.language-badge-typescript { top: 172px; left: 38%; animation-delay: -0.75s; }
+.language-badge-excel { top: 172px; left: 74%; animation-delay: -2.25s; }
+
+@keyframes language-float {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-8px) rotate(2deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .language-badge { animation: none; }
+}
+
 
 .skills-item:not(:last-child) { margin-bottom: 15px; }
 
