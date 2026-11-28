@@ -877,6 +877,11 @@ main {
 .skill-badge-app { top: 82px; left: 8%; animation-delay: -2s; }
 .skill-badge-cyber { top: 82px; left: 62%; animation-delay: -3s; }
 
+/**
+ * languages
+ */
+
+
 .language-animation {
   position: relative;
   width: min(100%, 480px);
@@ -909,8 +914,9 @@ main {
 .language-badge-c { top: 88px; left: 44%; animation-delay: -1.5s; }
 .language-badge-java { top: 88px; left: 74%; animation-delay: -3s; }
 .language-badge-sql { top: 172px; left: 2%; animation-delay: -1.25s; }
-.language-badge-typescript { top: 172px; left: 38%; animation-delay: -0.75s; }
+.language-badge-typescript { top: 172px; left: 26%; animation-delay: -0.75s; }
 .language-badge-excel { top: 172px; left: 74%; animation-delay: -2.25s; }
+.language-badge-word { top: 172px; left: 50%; animation-delay: -1.75s; }
 
 @keyframes language-float {
   0%, 100% { transform: translateY(0) rotate(-2deg); }
