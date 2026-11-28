@@ -848,6 +848,35 @@ main {
 
 .skills-list { padding: 20px; }
 
+.skill-animation {
+  position: relative;
+  width: min(100%, 300px);
+  height: 150px;
+  margin: 10px auto;
+}
+
+.skill-badge {
+  position: absolute;
+  display: flex;
+  width: 72px;
+  height: 64px;
+  align-items: center;
+  justify-content: center;
+  animation: language-float 4s ease-in-out infinite;
+}
+
+.skill-badge img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.skill-badge-design { top: 4px; left: 8%; }
+.skill-badge-development { top: 4px; left: 62%; animation-delay: -1s; }
+.skill-badge-app { top: 82px; left: 8%; animation-delay: -2s; }
+.skill-badge-cyber { top: 82px; left: 62%; animation-delay: -3s; }
+
 .language-animation {
   position: relative;
   width: min(100%, 480px);
@@ -889,7 +918,8 @@ main {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .language-badge { animation: none; }
+  .language-badge,
+  .skill-badge { animation: none; }
 }
 
 .skills-item:not(:last-child) { margin-bottom: 15px; }
