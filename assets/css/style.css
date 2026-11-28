@@ -892,7 +892,6 @@ main {
   .language-badge { animation: none; }
 }
 
-
 .skills-item:not(:last-child) { margin-bottom: 15px; }
 
 .skill .title-wrapper {
